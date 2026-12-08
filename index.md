@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am a Senior Engineer at China Minmetals Corporation. I hold an MSc in Robotics from the University of Manchester and a BSc (Hons) in Digital Media Technology from the Beijing University of Technology. My research focuses on 3D perception and applied machine learning, including point-cloud registration, LiDAR-camera calibration and occupancy mapping, reproducible benchmarking for industrial fault diagnosis, and learned image compression.
+I am a Senior Engineer at China Minmetals Corporation. I hold an MSc in Robotics from the University of Manchester and a BSc (Hons) in Digital Media Technology from the Beijing University of Technology. My research focuses on computer vision, 3D perception for robotics, machine learning for industrial applications, and data-driven analysis for urban planning, environmental studies and public health.
 
 ## Research Interests
 
