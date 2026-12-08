@@ -8,6 +8,7 @@ main:
     code: https://github.com/ziyicheng427/MCDReg
     bibtex: 
     notes: Under Review
+    image: ./assets/img/mcdreg.gif
 
   - title: "TRIAD: Consistency-Guided LiDAR-Camera Calibration, Point Cloud Registration, and Dynamic Occupancy Mapping with Cross-Layer Confidence Propagation"
     authors: <strong>Ziyi Cheng</strong>, Yue Zhang
@@ -16,7 +17,8 @@ main:
     pdf: 
     code: https://github.com/ziyicheng427/TRIAD
     bibtex: 
-    notes: Manuscript, 2026
+    notes: Under Review
+    image: ./assets/img/triad.gif
 
   - title: "EdgeFault-Bench: Auditable Cross-Condition Evaluation for Industrial Time-Series Diagnosis"
     authors: <strong>Ziyi Cheng</strong>
@@ -26,6 +28,7 @@ main:
     code: https://github.com/ziyicheng427/edgefault-bench
     bibtex: 
     notes: Software, v1.2.0
+    image: ./assets/img/edgefault_bench.gif
 
   - title: Research on image compression algorithms based on deep learning
     authors: <strong>Ziyi Cheng</strong>
