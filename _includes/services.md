@@ -5,6 +5,6 @@
   <li>Master’s Degree with Distinction, University of Manchester</li>
   <li>Merit Student of Beijing(Top 1%)</li>
   <li>Outstanding graduate of Beijing(Top 1%)</li>
-  <li>Bachelor’s Degree with Honours, BJUT(Top 5%)</li>
-  <li>First-grade Academic Scholarship, BJUT(Top 5%)</li>
+  <li>Bachelor’s Degree with Honours(Top 5%)</li>
+  <li>First-grade Academic Scholarship(Top 5%)</li>
 </ul>
