@@ -1,11 +1,38 @@
 main:
 
+  - title: "MCDReg: Mode-Conditioned Marginal Distillation for Unsupervised Point Cloud Registration"
+    authors: <strong>Ziyi Cheng</strong>, Yu-Chuan Hao, Yue Zhang
+    conference_short: 3D Vision/ML
+    conference: "Unsupervised point-cloud registration that keeps several geometrically supported pose hypotheses alive during training instead of committing to a single pseudo-target, gaining 3.1 and 12.3 points of registration recall on 3DMatch and 3DLoMatch over a single-hypothesis teacher.(Press Code to know more)"
+    pdf: 
+    code: https://github.com/ziyicheng427/MCDReg
+    bibtex: 
+    notes: Under Review
+
+  - title: "TRIAD: Consistency-Guided LiDAR-Camera Calibration, Point Cloud Registration, and Dynamic Occupancy Mapping with Cross-Layer Confidence Propagation"
+    authors: <strong>Ziyi Cheng</strong>, Yue Zhang
+    conference_short: SLAM/3D Perception
+    conference: "A unified perception stack in which targetless LiDAR-camera calibration, hierarchical point-cloud registration and dynamic occupancy mapping follow one consistency-to-confidence principle, with explicit interfaces that pass calibration covariance, registration uncertainty and occupancy belief between the modules.(Press Code to know more)"
+    pdf: 
+    code: https://github.com/ziyicheng427/TRIAD
+    bibtex: 
+    notes: Manuscript, 2026
+
+  - title: "EdgeFault-Bench: Auditable Cross-Condition Evaluation for Industrial Time-Series Diagnosis"
+    authors: <strong>Ziyi Cheng</strong>
+    conference_short: ML/Benchmark
+    conference: "A versioned, leakage-audited benchmark framework that tests whether fault-diagnosis models stay reliable under unseen operating conditions and whether compact models really reduce edge-inference cost, with dataset and model plugin interfaces and a formally specified (TLA+) experiment lifecycle.(Press Code to know more)"
+    pdf: 
+    code: https://github.com/ziyicheng427/edgefault-bench
+    bibtex: 
+    notes: Software, v1.2.0
+
   - title: Research on image compression algorithms based on deep learning
     authors: <strong>Ziyi Cheng</strong>
     conference_short: Image Processing/ML
-    conference: Proposed an end-to-end image compression framework based on deep learning, which enhanced both efficiency and quility of image compression method.(Press PDF to know more)
+    conference: Proposed an end-to-end image compression framework based on deep learning, which enhanced both efficiency and quality of image compression method.(Press PDF to know more)
     pdf: ./assets/files/image_compression_overview.pdf
-    code: https://github.com/ziyicheng427/image_compression_qdram
+    code: https://github.com/ziyicheng427/EICNet
     bibtex: 
     image: ./assets/img/image_compression.gif
     notes: Outstanding Thesis(Score with 92 out of 100)
@@ -34,7 +61,7 @@ main:
   - title: Machine learning-based study to distinguish sea otters from river otters
     authors: <strong>Ziyi Cheng</strong>
     conference_short: Machine Learning
-    conference: Used machine learning to distinguish between see and river otters.(Press PDF to know more)
+    conference: Used machine learning to distinguish between sea and river otters.(Press PDF to know more)
     pdf: ./assets/files/otter_overview.pdf
     code: 
     page: 

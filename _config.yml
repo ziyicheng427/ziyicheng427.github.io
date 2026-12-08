@@ -1,19 +1,19 @@
 # Basic Information 
 title: Ziyi Cheng
-position: Graduate Student
-affiliation: the University of Manchester
+position: Senior Engineer
+affiliation: China Minmetals Corporation
+affiliation_link: https://www.minmetals.com/
 email: ziyi.cheng@student.manchester.ac.uk
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Ziyi Cheng, 3D computer vision, point cloud registration, LiDAR-camera calibration, occupancy mapping, robotics, machine learning, fault diagnosis, image compression
+description: "Personal homepage of Ziyi Cheng, Senior Engineer at China Minmetals Corporation, working on 3D computer vision, LiDAR perception and applied machine learning."
+canonical: https://ziyicheng427.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: 
-cv_link: assets/files/CV_Ziyi_Cheng.pdf
+google_scholar: "https://scholar.google.com/citations?user=DimEgREAAAAJ&hl=en"
 github_link: https://github.com/ziyicheng427
 linkedin: https://www.linkedin.com/in/ziyi-cheng-537535246
 twitter: 
