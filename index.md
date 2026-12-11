@@ -9,7 +9,7 @@ I am a Senior Engineer at China Minmetals Corporation. I hold an MSc in Robotics
 ## Research Interests
 
 - **Computer Vision**
-- **3D Perception for Robotics** (Point-Cloud Registration, LiDAR-Camera Calibration, Occupancy Mapping)
+- **3D Perception for Robotics**
 - **Machine Learning for Industrial Applications**
 - **Data-Driven Analysis for Urban Planning, Environmental Studies and Public Health**
 
